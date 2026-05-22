@@ -1,8 +1,21 @@
-Aula 26:
+Aula 26
 
 Para fechar tab - Ctrl W
 Para selecionar tudo - Ctrl A
 Para eliminar tudo - Ctrl Y
+
+
+
+Aula 27
+
+A API é a interface para a programação de aplicações
+
+Numa API:
+
+Get -> Pedir
+Post -> Levar
+Put -> Trocar
+Delete -> Apagar
 
 
 
